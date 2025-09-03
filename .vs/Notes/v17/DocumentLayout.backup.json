@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\notespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\notespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\noteentrypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\noteentrypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\noteentrypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\noteentrypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\data\\notedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\data\\notedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\notespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\notespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|c:\\users\\jdidi\\desktop\\education\\crossplatform\\notes\\notes\\notes\\mainpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{CF140A5A-020B-4357-8C2F-ADC10874D713}|notes\\notes\\notes.csproj|solutionrelative:notes\\notes\\mainpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NoteDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\Data\\NoteDatabase.cs",
+              "RelativeDocumentMoniker": "Notes\\notes\\Data\\NoteDatabase.cs",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\Data\\NoteDatabase.cs",
+              "RelativeToolTip": "Notes\\notes\\Data\\NoteDatabase.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwCEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-23T22:54:25.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Notes\\notes\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\App.xaml.cs",
+              "RelativeToolTip": "Notes\\notes\\App.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T13:05:17.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\App.xaml",
+              "RelativeDocumentMoniker": "Notes\\notes\\App.xaml",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\App.xaml",
+              "RelativeToolTip": "Notes\\notes\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-10T13:05:11.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\NotesPage.xaml.cs",
+              "RelativeDocumentMoniker": "Notes\\notes\\NotesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\NotesPage.xaml.cs",
+              "RelativeToolTip": "Notes\\notes\\NotesPage.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T12:50:23.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\NotesPage.xaml",
+              "RelativeDocumentMoniker": "Notes\\notes\\NotesPage.xaml",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\NotesPage.xaml",
+              "RelativeToolTip": "Notes\\notes\\NotesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-10T12:46:17.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NoteEntryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\NoteEntryPage.xaml.cs",
+              "RelativeDocumentMoniker": "Notes\\notes\\NoteEntryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\NoteEntryPage.xaml.cs",
+              "RelativeToolTip": "Notes\\notes\\NoteEntryPage.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T12:33:29.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NoteEntryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\NoteEntryPage.xaml",
+              "RelativeDocumentMoniker": "Notes\\notes\\NoteEntryPage.xaml",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\NoteEntryPage.xaml",
+              "RelativeToolTip": "Notes\\notes\\NoteEntryPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-10T12:32:47.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Note.cs",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\Models\\Note.cs",
+              "RelativeDocumentMoniker": "Notes\\notes\\Models\\Note.cs",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\Models\\Note.cs",
+              "RelativeToolTip": "Notes\\notes\\Models\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T12:27:37.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Notes\\notes\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\MainPage.xaml",
+              "RelativeToolTip": "Notes\\notes\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-03T16:33:48.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Notes\\notes\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\jdidi\\Desktop\\Education\\CrossPlatform\\Notes\\Notes\\notes\\MainPage.xaml.cs",
+              "RelativeToolTip": "Notes\\notes\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T11:52:38.754Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
